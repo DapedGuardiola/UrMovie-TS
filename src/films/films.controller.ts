@@ -5,7 +5,10 @@ import {FilmsService} from './films.service';
 export class FilmsController {
     constructor(private readonly filmsService : FilmsService,){ }
     @Get()
+    @Render('movie_list')
     async findAll(){
-        return this.filmsService.findAll();
+        const films = await this.filmsService.findAll();
+        console.log(films);
+        return {films};
     }
 }

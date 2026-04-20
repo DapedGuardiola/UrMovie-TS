@@ -12,7 +12,7 @@ export class FilmsService {
     ){}
 
     async findAll() {
-        return this.filmsRepository.find();
+    return this.filmsRepository.find();
     }
 
     async findOne(id: number){
