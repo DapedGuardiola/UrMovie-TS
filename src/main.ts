@@ -1,10 +1,20 @@
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
-import { Validator } from 'class-validator';
+import { ValidationPipe } from '@nestjs/common';
+import { FilmsService } from './films/films.service';
+import { join } from 'path';
+import * as fs from 'fs';
+
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
-  app.useGlobalPipes()
+
+  app.useGlobalPipes(new ValidationPipe({
+    whitelist: true,
+    forbidNonWhitelisted: true,
+    transform: true,
+  }));
+
   await app.listen(process.env.PORT ?? 3000);
 }
 bootstrap();

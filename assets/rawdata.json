@@ -1,0 +1,43 @@
+{
+  "films": [
+  {
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "description": "Seorang pencuri yang mencuri rahasia korporat melalui penggunaan teknologi berbagi mimpi.",
+    "rating": 8.8,
+    "year": 2010,
+    "posterUrl": "https://res.cloudinary.com/dv5yjqds0/image/upload/v1776655168/inceptions_vput7x.jpg"
+  },
+  {
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "description": "Ketika ancaman yang dikenal sebagai Joker muncul, Batman harus menerima salah satu tes psikologis terbesar.",
+    "rating": 9.0,
+    "year": 2008,
+    "posterUrl": "https://res.cloudinary.com/dv5yjqds0/image/upload/v1776655168/thedarkknight_mkz9ba.jpg"
+  },
+  {
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "description": "Sekelompok penjelajah melakukan perjalanan melalui lubang cacing di luar angkasa dalam upaya untuk memastikan kelangsungan hidup umat manusia.",
+    "rating": 8.7,
+    "year": 2014,
+    "posterUrl": "https://res.cloudinary.com/dv5yjqds0/image/upload/v1776655168/interstellar_eqy4kq.jpg"
+  },
+  {
+    "title": "The Godfather",
+    "genre": "Drama",
+    "description": "Kepala keluarga mafia yang sudah tua menyerahkan kendali kerajaan rahasianya kepada putranya yang enggan.",
+    "rating": 9.2,
+    "year": 1972,
+    "posterUrl": "https://res.cloudinary.com/dv5yjqds0/image/upload/v1776655167/thegodfather_vzotue.jpg"
+  },
+  {
+    "title": "Pulp Fiction",
+    "genre": "Crime",
+    "description": "Kehidupan dua pembunuh bayaran, seorang petinju, dan istri seorang gangster saling terkait dalam empat kisah kekerasan dan penebusan.",
+    "rating": 8.9,
+    "year": 1994,
+    "posterUrl": "https://res.cloudinary.com/dv5yjqds0/image/upload/v1776655168/pulpfiction_xk92wr.jpg"
+  }]
+}

@@ -1,26 +1,29 @@
 import { Injectable } from '@nestjs/common';
-import { CreateFilmDto } from './dto/create-film.dto';
-import { UpdateFilmDto } from './dto/update-film.dto';
+import { InjectRepository } from '@nestjs/typeorm';
+import { CreateFilmsDTO } from './dto/create-film.dto';
+import { Repository } from 'typeorm';
+import { Film } from './entities/films.entity';
 
 @Injectable()
 export class FilmsService {
-  create(createFilmDto: CreateFilmDto) {
-    return 'This action adds a new film';
-  }
+    constructor(
+    @InjectRepository(Film)
+    private filmsRepository: Repository<Film>,
+    ){}
 
-  findAll() {
-    return `This action returns all films`;
-  }
+    async findAll() {
+        return this.filmsRepository.find();
+    }
 
-  findOne(id: number) {
-    return `This action returns a #${id} film`;
-  }
-
-  update(id: number, updateFilmDto: UpdateFilmDto) {
-    return `This action updates a #${id} film`;
-  }
-
-  remove(id: number) {
-    return `This action removes a #${id} film`;
-  }
+    async findOne(id: number){
+        return  this.filmsRepository.findOneBy({id});
+    }
+    async isEmpty(){
+        const repoCount = await this.filmsRepository.count();
+        return repoCount ===0;
+    }
+    async create(dto: CreateFilmsDTO[]){
+        const films = await this.filmsRepository.create(dto);
+        return await this.filmsRepository.save(films);
+    }
 }

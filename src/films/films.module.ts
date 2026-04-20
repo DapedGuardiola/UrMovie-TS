@@ -1,12 +1,13 @@
 import { Module } from '@nestjs/common';
 import { FilmsService } from './films.service';
-import {TypeOrmModule} from '@nestjs/typeorm'
 import { FilmsController } from './films.controller';
-import { Film } from './entities/film.entity';
+import { TypeOrmModule } from '@nestjs/typeorm';
+import { Film } from './entities/films.entity';
+
 @Module({
   imports: [TypeOrmModule.forFeature([Film])],
-  controllers: [FilmsController],
   providers: [FilmsService],
-  exports: [FilmsService],
+  controllers: [FilmsController],
+  exports : [FilmsService],
 })
 export class FilmsModule {}
